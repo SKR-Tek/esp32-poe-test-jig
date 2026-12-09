@@ -10,12 +10,7 @@ Full-resolution clamping animation: [showcase/jig_clamping.mp4](showcase/jig_cla
 
 ## System Architecture
 
-```mermaid
-flowchart LR
-    GUI["Host PySide6 Test Runner<br/>(test_runner/app.py)"] -->|"USB Serial (115200) / Mock"| CTRL["Test Controller Interface<br/>(INA226 + MOSFET Switch + UART)"]
-    CTRL -->|"J1 2x20 2.54 mm Ribbon<br/>(Non-RPi: Pin 4 = +3V3)"| PCB["2-Layer Carrier PCB<br/>(esp32_poe_carrier.kicad_pcb)"]
-    PCB -->|"8x Replaceable R75-3W / P75<br/>Pogo Pins (9.99 mm Span)"| DUT["OLIMEX ESP32-POE DUT<br/>(EXT1 + BAT1)"]
-```
+![System Architecture](showcase/system_architecture.png)
 
 - **Mechanical Fixture (`mech_fixture/build_fixture.py`)**: 3 mm laser-cut clear cast acrylic stack (`base_plate` extended to `X_max = 92 mm`, `dut_registration_plate`, `pressure_plate`), `GH-201A` horizontal toggle clamp on a `12–14 mm` riser pressing onto an `18.43 mm` solid acrylic landing pad, `Ø 2.1 mm` DUT guide pins (`MH1–MH3`), corner M4 guide posts with sliding stop collars & return springs, and 4 `Ø 2.0 mm` non-conductive Delrin (POM) pusher pins.
 - **Carrier PCB (`carrier_pcb/generate_carrier_pcb.py`)**: 2-layer FR4 through-hole (100 × 120 mm, 1.6 mm board, hand-solderable THT assembly) routing all 8 test nets (`+5V`, `+3V3`, `GND`, `ESP_EN`, `GPIO0`, `U0TXD`, `U0RXD`, `VBAT`) to `J1` (`2x20` 2.54 mm IDC header) with odd pins `1..15` tied to the `B.Cu` `GND` pour and `0` KiCad 10 DRC errors.
