@@ -1,0 +1,26 @@
+# Python & Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Blender backups & temp files
+*.blend1
+*.blend2
+renders/anim_frames/
+
+# KiCad lock, backup, and cache files
+*-backups/
+*.lck
+~*.lck
+*.kicad_prl
+fp-info-cache
+.history/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+UART_issue.png
+Vcc_short.png
+AGENTS.md

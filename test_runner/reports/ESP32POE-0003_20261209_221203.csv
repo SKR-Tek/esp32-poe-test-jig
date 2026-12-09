@@ -1,0 +1,14 @@
+SKR Tek ESP32-POE Test Report,"Reference DUT: OLIMEX ESP32-POE, Apache-2.0 — SKR Tek"
+Serial Number,ESP32POE-0003,Operator,SKR_ENG,Backend,Mock (Fault: +3V3 Short-to-GND)
+Timestamp,20261209_221203,Overall Result,FAIL
+
+Net,Pad/Ref,Test,Measured,Min,Max,Status,Time
+GND,EXT1.3,GND Continuity,0.086 Ohm,0,0.25,PASS,22:12:03
++3V3,EXT1.2,3V3-to-GND Impedance (Short Check),0.003 kOhm,1,999,FAIL,22:12:03
++5V,EXT1.1,5V Rail Voltage (INA226),—,4.75,5.25,PENDING,22:12:03
++3V3,EXT1.2,3V3 Rail Voltage,—,3.15,3.45,PENDING,22:12:03
+VBAT,BAT1.1,VBAT Rail Voltage,—,3.55,4.25,PENDING,22:12:03
+ESP_EN,EXT1.4,ESP_EN Reset Pulse High,—,2.8,3.45,PENDING,22:12:03
+GPIO0,EXT1.5,GPIO0 Boot Strap Low,—,0,0.4,PENDING,22:12:03
+U0TXD,EXT1.6,UART TX Loopback / Esptool Sync,—,1,150,PENDING,22:12:03
+U0RXD,EXT1.8,UART RX Bootloader Handshake,—,110,120,PENDING,22:12:03

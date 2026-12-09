@@ -1,0 +1,18 @@
+Category,Item,Part / Spec,Qty,Unit Cost (INR),Unit Cost (USD),Ext Cost (INR),Ext Cost (USD),Notes
+PCB,Carrier PCB,"2-layer FR4 1.6 mm, HASL, single-sided SMD (100x120 mm)",1,250,3.00,250,3.00,JLCPCB Economic PCBA compatible; H5-H8 removed
+Mechanical,Base Plate,"3 mm Clear Cast Acrylic, laser cut (128x120 mm, X_max=92 mm)",1,180,2.15,180,2.15,Extended right tab for GH-201A toggle clamp
+Mechanical,DUT Registration Plate,"3 mm Clear Cast Acrylic, laser cut (100x120 mm)",1,160,1.90,160,1.90,Bottom-lead relief slots + 8 pogo clearances + J1 slot
+Mechanical,Pressure Plate,"3 mm Clear Cast Acrylic, laser cut (100x120 mm)",1,160,1.90,160,1.90,Merged cutout + 1.5 mm inner fillets + 18.43 mm GH-201A landing pad
+Mechanical,GH-201A Riser Block,"12-14 mm Acetal/Acrylic/Aluminum spacer block",1,60,0.72,60,0.72,Raises GH-201A base above 3 mm base_plate to clear 27.3 mm pressure_plate top
+Mechanical,Pusher Pins,"Delrin (POM) non-conductive pin, Ø 2.0 mm x 5.2 mm",4,15,0.18,60,0.72,Contacts bare FR4 zones only (no brass/metal contact)
+Electronic,Pogo Receptacles,"R75-3W solderable press-fit receptacle",8,22,0.26,176,2.08,Replaceable sockets (never solder probes directly)
+Electronic,Pogo Probes,"P75-E2 / P75-B1 spring test probe (9.99 mm working span)",8,25,0.30,200,2.40,7x EXT1 test nets + 1x VBAT at BAT1
+Electronic,Controller IDC Header,"2x20 2.54 mm vertical shrouded box header (J1)",1,35,0.42,35,0.42,Non-RPi pinout (Pin 4 = +3V3); odd pins 1..15 tied to GND
+Hardware,Toggle Clamp,"GH-201A horizontal hold-down toggle clamp (M4 base)",1,180,2.15,180,2.15,Includes rubber-tipped M6 spindle pressing on landing pad
+Hardware,Corner Guide Rods,"M4 x 45 mm stainless steel smooth/threaded guide posts",4,25,0.30,100,1.20,Corner alignment at (-28,-12), (56,-12), (56,92), (-28,92)
+Hardware,Lower Standoffs,"M4 x 11.5 mm hex/round standoff spacers",4,18,0.22,72,0.88,Supports carrier_pcb & dut_registration_plate stackup
+Hardware,Sliding Stop Collars,"M4 set-screw shaft collar, OD 6.4 mm x 2.0 mm",4,20,0.24,80,0.96,Sets lower travel limit above dut_registration_plate
+Hardware,Return Springs,"Helical compression spring (ID >= 4.2 mm, OD <= 6.5 mm, L=12 mm)",4,15,0.18,60,0.72,Lifts pressure_plate when GH-201A clamp is released
+Hardware,DUT Guide Pins,"2.1 mm brass/steel dowel pin (press-fit in base/reg)",3,12,0.14,36,0.42,0.1 mm clearance fit in 2.2 mm DUT mounting holes MH1-MH3
+Fasteners,M4 Screws & Nuts,"M4 x 10 mm SHCS + nylock nuts + washers",12,5,0.06,60,0.72,Secures GH-201A clamp and corner guide posts
+Total,Estimated Prototype BOM (1x Jig),,,,,1869,22.44,"Excludes shipping, taxes, and host controller/USB-UART adapter"

@@ -1,0 +1,1965 @@
+{
+  "attribution": "Reference DUT: OLIMEX ESP32-POE, Apache-2.0",
+  "source_pcb": "dut_source/HARDWARE/ESP32-PoE-hardware-revision-M2/ESP32-PoE_Rev_M2.kicad_pcb",
+  "coordinate_system": {
+    "units": "mm",
+    "origin": "board_bottom_left_top_view",
+    "axes": "+X right, +Y up (converted from KiCad Y-down)",
+    "kicad_bbox": {
+      "min_x": 90.15,
+      "min_y": 90.15,
+      "max_x": 118.15,
+      "max_y": 170.15
+    },
+    "kicad_aux_axis_origin": [
+      90.15,
+      170.15
+    ]
+  },
+  "board_outline": {
+    "width_mm": 28.0,
+    "height_mm": 80.0,
+    "bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 28.0,
+      "height": 80.0
+    },
+    "polygon_vertices": [
+      [
+        28.0,
+        0.0
+      ],
+      [
+        28.0,
+        80.0
+      ],
+      [
+        0.0,
+        80.0
+      ],
+      [
+        0.0,
+        17.496
+      ],
+      [
+        1.163,
+        16.353
+      ],
+      [
+        1.163,
+        7.463
+      ],
+      [
+        0.0,
+        6.32
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "mounting_holes": [
+    {
+      "ref": "MH1",
+      "footprint": "OLIMEX_Other-FP:NPTH_2.2mm",
+      "pad": "",
+      "type": "np_thru_hole",
+      "x": 2.56,
+      "y": 52.675,
+      "drill_mm": 2.2
+    },
+    {
+      "ref": "MH2",
+      "footprint": "OLIMEX_Other-FP:NPTH_2.2mm",
+      "pad": "",
+      "type": "np_thru_hole",
+      "x": 25.42,
+      "y": 52.675,
+      "drill_mm": 2.2
+    },
+    {
+      "ref": "MH3",
+      "footprint": "OLIMEX_Other-FP:NPTH_2.2mm",
+      "pad": "",
+      "type": "np_thru_hole",
+      "x": 7.386,
+      "y": 2.637,
+      "drill_mm": 2.2
+    }
+  ],
+  "test_net_pads": {
+    "+5V": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "1",
+        "pad_type": "thru_hole",
+        "net": "+5V",
+        "x": 1.29,
+        "y": 46.93,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "1",
+          "pad_type": "thru_hole",
+          "net": "+5V",
+          "x": 1.29,
+          "y": 46.93,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "C1",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 6.243,
+          "y": 6.955,
+          "drill_mm": null
+        },
+        {
+          "ref": "CHRG1",
+          "value": "LED/YELLOW/0603",
+          "footprint": "OLIMEX_LEDs-FP:LED_0603_KA",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 5.989,
+          "y": 6.828,
+          "drill_mm": null
+        },
+        {
+          "ref": "D1",
+          "value": "1N5822/SS34/SMA",
+          "footprint": "OLIMEX_Diodes-FP:SMA-KA",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 5.1,
+          "y": 43.999,
+          "drill_mm": null
+        },
+        {
+          "ref": "D1",
+          "value": "1N5822/SS34/SMA",
+          "footprint": "OLIMEX_Diodes-FP:SMA-KA",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 5.1,
+          "y": 43.872,
+          "drill_mm": null
+        },
+        {
+          "ref": "D3",
+          "value": "1N5822/SS34/SMA",
+          "footprint": "OLIMEX_Diodes-FP:SMA-KA",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 1.711,
+          "y": 18.385,
+          "drill_mm": null
+        },
+        {
+          "ref": "D3",
+          "value": "1N5822/SS34/SMA",
+          "footprint": "OLIMEX_Diodes-FP:SMA-KA",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 1.584,
+          "y": 18.385,
+          "drill_mm": null
+        },
+        {
+          "ref": "FET1",
+          "value": "WPM2015-3/TR",
+          "footprint": "OLIMEX_Transistors-FP:SOT23",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 9.3266,
+          "y": 31.4025,
+          "drill_mm": null
+        },
+        {
+          "ref": "FET2",
+          "value": "WPM2015-3/TR",
+          "footprint": "OLIMEX_Transistors-FP:SOT23",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 2.499,
+          "y": 20.671,
+          "drill_mm": null
+        },
+        {
+          "ref": "PWR1",
+          "value": "LED/RED/0603",
+          "footprint": "OLIMEX_LEDs-FP:LED_0603_KA",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 2.052,
+          "y": 6.828,
+          "drill_mm": null
+        },
+        {
+          "ref": "R1",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 0.782,
+          "y": 48.992,
+          "drill_mm": null
+        },
+        {
+          "ref": "R4",
+          "value": "47k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 1.671,
+          "y": 64.867,
+          "drill_mm": null
+        },
+        {
+          "ref": "U3",
+          "value": "TP4054-42-SOT25-R(SOT23-5)",
+          "footprint": "OLIMEX_IC-FP:SOT-23-5",
+          "pad": "4",
+          "pad_type": "smd",
+          "net": "+5V",
+          "x": 4.749,
+          "y": 7.143,
+          "drill_mm": null
+        }
+      ]
+    },
+    "+3V3": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "2",
+        "pad_type": "thru_hole",
+        "net": "+3.3V",
+        "x": 1.29,
+        "y": 44.39,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "2",
+          "pad_type": "thru_hole",
+          "net": "+3.3V",
+          "x": 1.29,
+          "y": 44.39,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "UEXT1",
+          "value": "P-B-V-10-LF",
+          "footprint": "OLIMEX_Connectors-FP:GBH-254-SMT-10",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 8.91,
+          "y": 42.692,
+          "drill_mm": null
+        },
+        {
+          "ref": "C10",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 15.514,
+          "y": 31.974,
+          "drill_mm": null
+        },
+        {
+          "ref": "C22",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 15.895,
+          "y": 17.623,
+          "drill_mm": null
+        },
+        {
+          "ref": "C29",
+          "value": "NA(120pF/50V/5%/C0G/C0402)",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 10.053,
+          "y": 17.242,
+          "drill_mm": null
+        },
+        {
+          "ref": "FET3",
+          "value": "WPM2015-3/TR",
+          "footprint": "OLIMEX_Transistors-FP:SOT23",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 15.5775,
+          "y": 30.0334,
+          "drill_mm": null
+        },
+        {
+          "ref": "L2",
+          "value": "1.0uH/4.2A/DCR=35mR/20%/2.00x1.60x1.00mm/L2016(PIM201610-1R0MTS00)",
+          "footprint": "OLIMEX_RLC-FP:L_2016_MM",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 15.833,
+          "y": 19.528,
+          "drill_mm": null
+        },
+        {
+          "ref": "L5",
+          "value": "FB0805/600R/2A",
+          "footprint": "OLIMEX_RLC-FP:L_0805_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 12.974,
+          "y": 57.882,
+          "drill_mm": null
+        },
+        {
+          "ref": "R16",
+          "value": "NA(10k/R0402)",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 4.465,
+          "y": 31.72,
+          "drill_mm": null
+        },
+        {
+          "ref": "R2",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 7.64,
+          "y": 47.468,
+          "drill_mm": null
+        },
+        {
+          "ref": "R29",
+          "value": "220k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 10.053,
+          "y": 18.512,
+          "drill_mm": null
+        },
+        {
+          "ref": "R31",
+          "value": "2.2k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 26.563,
+          "y": 63.978,
+          "drill_mm": null
+        },
+        {
+          "ref": "R32",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 1.671,
+          "y": 66.137,
+          "drill_mm": null
+        },
+        {
+          "ref": "R35",
+          "value": "2.2k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 14.117,
+          "y": 50.008,
+          "drill_mm": null
+        },
+        {
+          "ref": "R36",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 26.563,
+          "y": 64.867,
+          "drill_mm": null
+        },
+        {
+          "ref": "R37",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 12.466,
+          "y": 56.104,
+          "drill_mm": null
+        },
+        {
+          "ref": "R39",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 26.563,
+          "y": 61.184,
+          "drill_mm": null
+        },
+        {
+          "ref": "R44",
+          "value": "NA/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 26.563,
+          "y": 62.962,
+          "drill_mm": null
+        },
+        {
+          "ref": "R48",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 26.436,
+          "y": 66.391,
+          "drill_mm": null
+        },
+        {
+          "ref": "RM3",
+          "value": "RA1206_(4X0603)_4B8_2.2k",
+          "footprint": "OLIMEX_RLC-FP:R_MATRIX_4",
+          "pad": "1.2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 16.657,
+          "y": 57.755,
+          "drill_mm": null
+        },
+        {
+          "ref": "RM3",
+          "value": "RA1206_(4X0603)_4B8_2.2k",
+          "footprint": "OLIMEX_RLC-FP:R_MATRIX_4",
+          "pad": "2.2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 17.546,
+          "y": 57.755,
+          "drill_mm": null
+        },
+        {
+          "ref": "RM3",
+          "value": "RA1206_(4X0603)_4B8_2.2k",
+          "footprint": "OLIMEX_RLC-FP:R_MATRIX_4",
+          "pad": "3.2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 18.308,
+          "y": 57.755,
+          "drill_mm": null
+        },
+        {
+          "ref": "RM3",
+          "value": "RA1206_(4X0603)_4B8_2.2k",
+          "footprint": "OLIMEX_RLC-FP:R_MATRIX_4",
+          "pad": "4.2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 19.197,
+          "y": 57.755,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "+3.3V",
+          "x": 5.49,
+          "y": 77.572,
+          "drill_mm": null
+        }
+      ]
+    },
+    "GND": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "3",
+        "pad_type": "thru_hole",
+        "net": "GND",
+        "x": 1.29,
+        "y": 41.85,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "3",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 1.29,
+          "y": 41.85,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "UEXT1",
+          "value": "P-B-V-10-LF",
+          "footprint": "OLIMEX_Connectors-FP:GBH-254-SMT-10",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.91,
+          "y": 48.942,
+          "drill_mm": null
+        },
+        {
+          "ref": "BAT1",
+          "value": "DW02S",
+          "footprint": "OLIMEX_Connectors-FP:LIPO_BAT_VERTICAL_DW02S",
+          "pad": "2",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 2.9232,
+          "y": 1.8902,
+          "drill_mm": 0.9
+        },
+        {
+          "ref": "C25",
+          "value": "470uF/10V/20%/Low_ESR/RM2.5/6.0x11mm",
+          "footprint": "OLIMEX_RLC-FP:CPOL-RM2.5mm_6.3x11mm_PTH",
+          "pad": "2",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 5.608,
+          "y": 36.78,
+          "drill_mm": 0.9
+        },
+        {
+          "ref": "C27",
+          "value": "15uF/100V/20%/RM2.5/6.3x11mm(Farnell:1281844)",
+          "footprint": "OLIMEX_RLC-FP:CPOL-RM2.5mm_6.3x11mm_PTH",
+          "pad": "2",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 23.241,
+          "y": 37.816,
+          "drill_mm": 0.9
+        },
+        {
+          "ref": "LAN_CON1",
+          "value": "RJP-003TC1(LPJ4112CNL)",
+          "footprint": "OLIMEX_Connectors-FP:RJP-003TC1(LPJ4112CNL)",
+          "pad": "7",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 20.086,
+          "y": 14.344,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "LAN_CON1",
+          "value": "RJP-003TC1(LPJ4112CNL)",
+          "footprint": "OLIMEX_Connectors-FP:RJP-003TC1(LPJ4112CNL)",
+          "pad": "8",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 21.356,
+          "y": 11.804,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 20.094,
+          "y": 20.006,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 21.094,
+          "y": 20.006,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 19.294,
+          "y": 20.806,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 21.894,
+          "y": 20.806,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 20.594,
+          "y": 21.306,
+          "drill_mm": 1.2
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 19.294,
+          "y": 21.806,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 21.894,
+          "y": 21.806,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 20.094,
+          "y": 22.606,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 21.094,
+          "y": 22.606,
+          "drill_mm": 0.4
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 11.19,
+          "y": 73.132,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 11.19,
+          "y": 71.332,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 11.19,
+          "y": 69.532,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 12.99,
+          "y": 73.132,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 12.99,
+          "y": 71.332,
+          "drill_mm": 1.3
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 12.99,
+          "y": 69.532,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 14.79,
+          "y": 73.132,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 14.79,
+          "y": 71.332,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "thru_hole",
+          "net": "GND",
+          "x": 14.79,
+          "y": 69.532,
+          "drill_mm": 0.6
+        },
+        {
+          "ref": "C1",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.021,
+          "y": 6.955,
+          "drill_mm": null
+        },
+        {
+          "ref": "C11",
+          "value": "100nF/10V/20%/X5R/C04020",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 19.197,
+          "y": 19.909,
+          "drill_mm": null
+        },
+        {
+          "ref": "C13",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 10.942,
+          "y": 18.004,
+          "drill_mm": null
+        },
+        {
+          "ref": "C14",
+          "value": "100nF/10V/20%/X5R/C04020",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 20.848,
+          "y": 26.386,
+          "drill_mm": null
+        },
+        {
+          "ref": "C15",
+          "value": "100nF/10V/20%/X5R/C04020",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 23.134,
+          "y": 18.004,
+          "drill_mm": null
+        },
+        {
+          "ref": "C16",
+          "value": "100nF/10V/20%/X5R/C04020",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 12.466,
+          "y": 19.401,
+          "drill_mm": null
+        },
+        {
+          "ref": "C17",
+          "value": "2.2uF/6.3V/10%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 15.387,
+          "y": 24.608,
+          "drill_mm": null
+        },
+        {
+          "ref": "C18",
+          "value": "100nF/10V/20%/X5R/C04020",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 15.641,
+          "y": 23.211,
+          "drill_mm": null
+        },
+        {
+          "ref": "C19",
+          "value": "1nF/50V/10%/X7R/C0402",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 1.671,
+          "y": 0.859,
+          "drill_mm": null
+        },
+        {
+          "ref": "C2",
+          "value": "1nF/2000V/10%/X7R/C1206",
+          "footprint": "OLIMEX_RLC-FP:C_1206_5MIL_DWS_ISO",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 7.132,
+          "y": 10.638,
+          "drill_mm": null
+        },
+        {
+          "ref": "C20",
+          "value": "1uF/10V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 2.56,
+          "y": 75.408,
+          "drill_mm": null
+        },
+        {
+          "ref": "C21",
+          "value": "NA(10uF/6.3V/20%/X5R/C0603)",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 24.6834,
+          "y": 20.798,
+          "drill_mm": null
+        },
+        {
+          "ref": "C22",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 14.117,
+          "y": 17.623,
+          "drill_mm": null
+        },
+        {
+          "ref": "C26",
+          "value": "NA(220pF/100V/C0603)",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 24.15,
+          "y": 31.466,
+          "drill_mm": null
+        },
+        {
+          "ref": "C28",
+          "value": "NA(100nF/10V/20%/X5R/C04020)",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 24.658,
+          "y": 61.311,
+          "drill_mm": null
+        },
+        {
+          "ref": "C3",
+          "value": "47uF/6.3V/20%/X5R/C0805",
+          "footprint": "OLIMEX_RLC-FP:C_0805_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 12.974,
+          "y": 59.787,
+          "drill_mm": null
+        },
+        {
+          "ref": "C6",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.656,
+          "y": 18.131,
+          "drill_mm": null
+        },
+        {
+          "ref": "C7",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 6.243,
+          "y": 18.131,
+          "drill_mm": null
+        },
+        {
+          "ref": "C8",
+          "value": "100nF/10V/20%/X5R/C04020",
+          "footprint": "OLIMEX_RLC-FP:C_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 10.815,
+          "y": 19.401,
+          "drill_mm": null
+        },
+        {
+          "ref": "C9",
+          "value": "22uF/6.3V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 15.641,
+          "y": 26.132,
+          "drill_mm": null
+        },
+        {
+          "ref": "D5",
+          "value": "SS510/100V/5A/0.85V/DO214AB(SMC)",
+          "footprint": "OLIMEX_Diodes-FP:DO214AB(SMC)_1(K)-2(A)",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 22.0672,
+          "y": 25.018,
+          "drill_mm": null
+        },
+        {
+          "ref": "L3",
+          "value": "FB0805/600R/2A",
+          "footprint": "OLIMEX_RLC-FP:L_0805_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 5.354,
+          "y": 12.543,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "6",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 12.34,
+          "y": 67.913,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "CH1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.69,
+          "y": 66.163,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "CH1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.69,
+          "y": 64.113,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "CH1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.69,
+          "y": 61.713,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "CH1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 19.29,
+          "y": 66.163,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "CH1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 19.29,
+          "y": 64.113,
+          "drill_mm": null
+        },
+        {
+          "ref": "MICRO_SD1",
+          "value": "TFC-9P-1.7H(ATFFS150A01BR016)",
+          "footprint": "OLIMEX_Connectors-FP:uSD(TFC-9P-1.xH(ATFFS150A01BR016))",
+          "pad": "CH1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 19.29,
+          "y": 61.713,
+          "drill_mm": null
+        },
+        {
+          "ref": "R1",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 1.798,
+          "y": 48.992,
+          "drill_mm": null
+        },
+        {
+          "ref": "R15",
+          "value": "2.2k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 26.309,
+          "y": 18.893,
+          "drill_mm": null
+        },
+        {
+          "ref": "R22",
+          "value": "470k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 1.671,
+          "y": 1.875,
+          "drill_mm": null
+        },
+        {
+          "ref": "R23",
+          "value": "10k/R1206",
+          "footprint": "OLIMEX_RLC-FP:R_1206_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 11.577,
+          "y": 26.386,
+          "drill_mm": null
+        },
+        {
+          "ref": "R26",
+          "value": "12.1k/1%/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 16.3196,
+          "y": 19.3574,
+          "drill_mm": null
+        },
+        {
+          "ref": "R30",
+          "value": "49.9k/1%/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 12.974,
+          "y": 17.242,
+          "drill_mm": null
+        },
+        {
+          "ref": "R34",
+          "value": "5.23k/1%/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 9.545,
+          "y": 36.673,
+          "drill_mm": null
+        },
+        {
+          "ref": "R41",
+          "value": "2.2k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 21.737,
+          "y": 26.386,
+          "drill_mm": null
+        },
+        {
+          "ref": "R42",
+          "value": "9.1k/R2512",
+          "footprint": "OLIMEX_RLC-FP:R_2512_MM_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 21.991,
+          "y": 45.9448,
+          "drill_mm": null
+        },
+        {
+          "ref": "R47",
+          "value": "220R/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 25.801,
+          "y": 75.789,
+          "drill_mm": null
+        },
+        {
+          "ref": "R5",
+          "value": "2.2k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 6.116,
+          "y": 5.812,
+          "drill_mm": null
+        },
+        {
+          "ref": "R6",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 7.132,
+          "y": 5.685,
+          "drill_mm": null
+        },
+        {
+          "ref": "R7",
+          "value": "9.1k/R2512",
+          "footprint": "OLIMEX_RLC-FP:R_2512_MM_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 17.063,
+          "y": 8.86,
+          "drill_mm": null
+        },
+        {
+          "ref": "R9",
+          "value": "100k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 2.941,
+          "y": 74.138,
+          "drill_mm": null
+        },
+        {
+          "ref": "RM1",
+          "value": "RA1206_(4X0603)_4B8_2.2k",
+          "footprint": "OLIMEX_RLC-FP:R_MATRIX_4",
+          "pad": "1.1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 17.038,
+          "y": 27.148,
+          "drill_mm": null
+        },
+        {
+          "ref": "RM1",
+          "value": "RA1206_(4X0603)_4B8_2.2k",
+          "footprint": "OLIMEX_RLC-FP:R_MATRIX_4",
+          "pad": "2.1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 17.038,
+          "y": 28.037,
+          "drill_mm": null
+        },
+        {
+          "ref": "RST1",
+          "value": "IT1185AU2",
+          "footprint": "OLIMEX_Buttons-FP:IT1185AU2_V2",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 2.171,
+          "y": 73.14,
+          "drill_mm": null
+        },
+        {
+          "ref": "T1",
+          "value": "LMUN2211LT1G(SOT-23)",
+          "footprint": "OLIMEX_Transistors-FP:SOT23",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 6.3065,
+          "y": 61.0214,
+          "drill_mm": null
+        },
+        {
+          "ref": "TVS1",
+          "value": "ESDS314DBVR(SOT-23-5)",
+          "footprint": "OLIMEX_Diodes-FP:SOT-23-5",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 14.976,
+          "y": 16.541,
+          "drill_mm": null
+        },
+        {
+          "ref": "U1",
+          "value": "CH340X(MSOP-10)",
+          "footprint": "OLIMEX_IC-FP:MSOP-10_Pitch-0.5mm_3.00x3.00x1.00mm",
+          "pad": "3",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 4.351,
+          "y": 20.925,
+          "drill_mm": null
+        },
+        {
+          "ref": "U3",
+          "value": "TP4054-42-SOT25-R(SOT23-5)",
+          "footprint": "OLIMEX_IC-FP:SOT-23-5",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 2.149,
+          "y": 6.193,
+          "drill_mm": null
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "24",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 23.044,
+          "y": 19.556,
+          "drill_mm": null
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "25",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 22.344,
+          "y": 18.856,
+          "drill_mm": null
+        },
+        {
+          "ref": "U4",
+          "value": "LAN8710A-EZC(QFN32)",
+          "footprint": "OLIMEX_IC-FP:QFN32_EP(33)_5.00x5.00x0.90mm_Pitch_0.50mm",
+          "pad": "33",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 20.594,
+          "y": 21.306,
+          "drill_mm": null
+        },
+        {
+          "ref": "U5",
+          "value": "TX4138(ESOIC-8)",
+          "footprint": "OLIMEX_Regulators-FP:ESOIC-8",
+          "pad": "4",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 17.679,
+          "y": 38.07,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 5.49,
+          "y": 78.842,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "15",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 5.49,
+          "y": 61.062,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "15",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 8.29,
+          "y": 61.332,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "38",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 22.49,
+          "y": 78.842,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "39",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 12.99,
+          "y": 71.332,
+          "drill_mm": null
+        },
+        {
+          "ref": "U7",
+          "value": "TPS62A02ADRLR(SOT-563-6)",
+          "footprint": "OLIMEX_Regulators-FP:SOT-563-6",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 12.835,
+          "y": 18.52,
+          "drill_mm": null
+        },
+        {
+          "ref": "U8",
+          "value": "NA(SN74LVC1G04DBVR(SOT23-5))",
+          "footprint": "OLIMEX_IC-FP:SOT-23-5",
+          "pad": "3",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 23.231,
+          "y": 64.928,
+          "drill_mm": null
+        },
+        {
+          "ref": "U9",
+          "value": "TPS2378DDAR(HSOIC-8)",
+          "footprint": "OLIMEX_Regulators-FP:ESOIC-8",
+          "pad": "5",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 19.705,
+          "y": 49.113,
+          "drill_mm": null
+        },
+        {
+          "ref": "U9",
+          "value": "TPS2378DDAR(HSOIC-8)",
+          "footprint": "OLIMEX_Regulators-FP:ESOIC-8",
+          "pad": "8",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 15.895,
+          "y": 49.113,
+          "drill_mm": null
+        },
+        {
+          "ref": "USB-UART1",
+          "value": "MISB-SWMM-5B-LF(USB_MICRO)",
+          "footprint": "OLIMEX_Connectors-FP:USB-MICRO_MISB-SWMM-5B_LF",
+          "pad": "5",
+          "pad_type": "smd",
+          "net": "GND",
+          "x": 6.726,
+          "y": 10.5205,
+          "drill_mm": null
+        }
+      ]
+    },
+    "ESP_EN": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "4",
+        "pad_type": "thru_hole",
+        "net": "/ESP_EN",
+        "x": 1.29,
+        "y": 39.31,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "4",
+          "pad_type": "thru_hole",
+          "net": "/ESP_EN",
+          "x": 1.29,
+          "y": 39.31,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "C20",
+          "value": "1uF/10V/20%/X5R/C0603",
+          "footprint": "OLIMEX_RLC-FP:C_0603_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "/ESP_EN",
+          "x": 4.338,
+          "y": 75.408,
+          "drill_mm": null
+        },
+        {
+          "ref": "D9",
+          "value": "1N5819S4(SOD-123)",
+          "footprint": "OLIMEX_Diodes-FP:SOD-123_1C-2A_KA",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "/ESP_EN",
+          "x": 2.946,
+          "y": 39.975,
+          "drill_mm": null
+        },
+        {
+          "ref": "R32",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "/ESP_EN",
+          "x": 2.687,
+          "y": 66.137,
+          "drill_mm": null
+        },
+        {
+          "ref": "RST1",
+          "value": "IT1185AU2",
+          "footprint": "OLIMEX_Buttons-FP:IT1185AU2_V2",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "/ESP_EN",
+          "x": 2.171,
+          "y": 68.786,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "3",
+          "pad_type": "smd",
+          "net": "/ESP_EN",
+          "x": 5.49,
+          "y": 76.302,
+          "drill_mm": null
+        }
+      ]
+    },
+    "GPIO0": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "5",
+        "pad_type": "thru_hole",
+        "net": "/GPIO0",
+        "x": 1.29,
+        "y": 36.77,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "5",
+          "pad_type": "thru_hole",
+          "net": "/GPIO0",
+          "x": 1.29,
+          "y": 36.77,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "D2",
+          "value": "BAT54C(SOT23-3)",
+          "footprint": "OLIMEX_Diodes-FP:SOT23-3",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "/GPIO0",
+          "x": 3.365,
+          "y": 28.865,
+          "drill_mm": null
+        },
+        {
+          "ref": "R44",
+          "value": "NA/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "/GPIO0",
+          "x": 25.547,
+          "y": 62.962,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "25",
+          "pad_type": "smd",
+          "net": "/GPIO0",
+          "x": 22.49,
+          "y": 62.332,
+          "drill_mm": null
+        },
+        {
+          "ref": "U8",
+          "value": "NA(SN74LVC1G04DBVR(SOT23-5))",
+          "footprint": "OLIMEX_IC-FP:SOT-23-5",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "/GPIO0",
+          "x": 23.231,
+          "y": 63.978,
+          "drill_mm": null
+        }
+      ]
+    },
+    "U0TXD": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "6",
+        "pad_type": "thru_hole",
+        "net": "/GPIO1\\U0TXD",
+        "x": 1.29,
+        "y": 34.23,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "6",
+          "pad_type": "thru_hole",
+          "net": "/GPIO1\\U0TXD",
+          "x": 1.29,
+          "y": 34.23,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "D7",
+          "value": "1N5819S4(SOD-123)",
+          "footprint": "OLIMEX_Diodes-FP:SOD-123_1C-2A_KA",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "/GPIO1\\U0TXD",
+          "x": 3.708,
+          "y": 26.259,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "35",
+          "pad_type": "smd",
+          "net": "/GPIO1\\U0TXD",
+          "x": 22.49,
+          "y": 75.032,
+          "drill_mm": null
+        }
+      ]
+    },
+    "U0RXD": {
+      "primary": {
+        "ref": "EXT1",
+        "value": "NS(HN1x10)",
+        "footprint": "OLIMEX_Connectors-FP:HN1x10",
+        "pad": "8",
+        "pad_type": "thru_hole",
+        "net": "/GPIO3\\U0RXD",
+        "x": 1.29,
+        "y": 29.15,
+        "drill_mm": 1.0
+      },
+      "all_candidates": [
+        {
+          "ref": "EXT1",
+          "value": "NS(HN1x10)",
+          "footprint": "OLIMEX_Connectors-FP:HN1x10",
+          "pad": "8",
+          "pad_type": "thru_hole",
+          "net": "/GPIO3\\U0RXD",
+          "x": 1.29,
+          "y": 29.15,
+          "drill_mm": 1.0
+        },
+        {
+          "ref": "D6",
+          "value": "1N5819S4(SOD-123)",
+          "footprint": "OLIMEX_Diodes-FP:SOD-123_1C-2A_KA",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "/GPIO3\\U0RXD",
+          "x": 3.708,
+          "y": 28.672,
+          "drill_mm": null
+        },
+        {
+          "ref": "R16",
+          "value": "NA(10k/R0402)",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "/GPIO3\\U0RXD",
+          "x": 3.449,
+          "y": 31.72,
+          "drill_mm": null
+        },
+        {
+          "ref": "R19",
+          "value": "10k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "2",
+          "pad_type": "smd",
+          "net": "/GPIO3\\U0RXD",
+          "x": 3.449,
+          "y": 30.577,
+          "drill_mm": null
+        },
+        {
+          "ref": "U6",
+          "value": "ESP32-WROOM-32E-N4",
+          "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+          "pad": "34",
+          "pad_type": "smd",
+          "net": "/GPIO3\\U0RXD",
+          "x": 22.49,
+          "y": 73.762,
+          "drill_mm": null
+        }
+      ]
+    },
+    "VBAT": {
+      "primary": {
+        "ref": "BAT1",
+        "value": "DW02S",
+        "footprint": "OLIMEX_Connectors-FP:LIPO_BAT_VERTICAL_DW02S",
+        "pad": "1",
+        "pad_type": "thru_hole",
+        "net": "Net-(U3-VBAT)",
+        "x": 2.9207,
+        "y": 3.9197,
+        "drill_mm": 0.9
+      },
+      "all_candidates": [
+        {
+          "ref": "BAT1",
+          "value": "DW02S",
+          "footprint": "OLIMEX_Connectors-FP:LIPO_BAT_VERTICAL_DW02S",
+          "pad": "1",
+          "pad_type": "thru_hole",
+          "net": "Net-(U3-VBAT)",
+          "x": 2.9207,
+          "y": 3.9197,
+          "drill_mm": 0.9
+        },
+        {
+          "ref": "FET2",
+          "value": "WPM2015-3/TR",
+          "footprint": "OLIMEX_Transistors-FP:SOT23",
+          "pad": "3",
+          "pad_type": "smd",
+          "net": "Net-(U3-VBAT)",
+          "x": 3.4465,
+          "y": 22.8808,
+          "drill_mm": null
+        },
+        {
+          "ref": "R17",
+          "value": "470k/R0402",
+          "footprint": "OLIMEX_RLC-FP:R_0402_5MIL_DWS",
+          "pad": "1",
+          "pad_type": "smd",
+          "net": "Net-(U3-VBAT)",
+          "x": 1.671,
+          "y": 2.891,
+          "drill_mm": null
+        },
+        {
+          "ref": "U3",
+          "value": "TP4054-42-SOT25-R(SOT23-5)",
+          "footprint": "OLIMEX_IC-FP:SOT-23-5",
+          "pad": "3",
+          "pad_type": "smd",
+          "net": "Net-(U3-VBAT)",
+          "x": 2.149,
+          "y": 7.143,
+          "drill_mm": null
+        }
+      ]
+    }
+  },
+  "keepout_components": {
+    "UEXT1": {
+      "ref": "UEXT1",
+      "value": "P-B-V-10-LF",
+      "footprint": "OLIMEX_Connectors-FP:GBH-254-SMT-10",
+      "x": 3.83,
+      "y": 40.417,
+      "width": 20.32,
+      "height": 10.8,
+      "center_x": 13.99,
+      "center_y": 45.817
+    },
+    "LAN_CON1": {
+      "ref": "LAN_CON1",
+      "value": "RJP-003TC1(LPJ4112CNL)",
+      "footprint": "OLIMEX_Connectors-FP:RJP-003TC1(LPJ4112CNL)",
+      "x": 9.581,
+      "y": -5.696,
+      "width": 17.2,
+      "height": 22.0,
+      "center_x": 18.181,
+      "center_y": 5.304
+    },
+    "RST1": {
+      "ref": "RST1",
+      "value": "IT1185AU2",
+      "footprint": "OLIMEX_Buttons-FP:IT1185AU2_V2",
+      "x": 0.421,
+      "y": 67.713,
+      "width": 3.5,
+      "height": 6.5,
+      "center_x": 2.171,
+      "center_y": 70.963
+    },
+    "C27": {
+      "ref": "C27",
+      "value": "15uF/100V/20%/RM2.5/6.3x11mm(Farnell:1281844)",
+      "footprint": "OLIMEX_RLC-FP:CPOL-RM2.5mm_6.3x11mm_PTH",
+      "x": 18.904,
+      "y": 34.729,
+      "width": 6.174,
+      "height": 6.174,
+      "center_x": 21.991,
+      "center_y": 37.816
+    },
+    "C25": {
+      "ref": "C25",
+      "value": "470uF/10V/20%/Low_ESR/RM2.5/6.0x11mm",
+      "footprint": "OLIMEX_RLC-FP:CPOL-RM2.5mm_6.3x11mm_PTH",
+      "x": 2.521,
+      "y": 32.443,
+      "width": 6.174,
+      "height": 6.174,
+      "center_x": 5.608,
+      "center_y": 35.53
+    },
+    "L4": {
+      "ref": "L4",
+      "value": "33uH/2.1A/DCR=0.1R/20%/DBS135(PD3316MT330)",
+      "footprint": "OLIMEX_RLC-FP:DBS135",
+      "x": 4.527,
+      "y": 21.078,
+      "width": 14.1,
+      "height": 9.6,
+      "center_x": 11.577,
+      "center_y": 25.878
+    },
+    "USB-UART1": {
+      "ref": "USB-UART1",
+      "value": "MISB-SWMM-5B-LF(USB_MICRO)",
+      "footprint": "OLIMEX_Connectors-FP:USB-MICRO_MISB-SWMM-5B_LF",
+      "x": 0.076,
+      "y": 7.158,
+      "width": 7.375,
+      "height": 9.5,
+      "center_x": 3.7635,
+      "center_y": 11.908
+    },
+    "BUT1": {
+      "ref": "BUT1",
+      "value": "IT1185AU2",
+      "footprint": "OLIMEX_Buttons-FP:IT1185AU2_V2",
+      "x": 24.059,
+      "y": 67.713,
+      "width": 3.5,
+      "height": 6.5,
+      "center_x": 25.809,
+      "center_y": 70.963
+    },
+    "U6": {
+      "ref": "U6",
+      "value": "ESP32-WROOM-32E-N4",
+      "footprint": "OLIMEX_Cases-FP:ESP32-WROVER_MODULE",
+      "x": 4.44,
+      "y": 54.882,
+      "width": 19.1,
+      "height": 31.4,
+      "center_x": 13.99,
+      "center_y": 70.582
+    },
+    "BAT1": {
+      "ref": "BAT1",
+      "value": "DW02S",
+      "footprint": "OLIMEX_Connectors-FP:LIPO_BAT_VERTICAL_DW02S",
+      "x": -0.0054,
+      "y": -0.1265,
+      "width": 4.5161,
+      "height": 6.0477,
+      "center_x": 2.2527,
+      "center_y": 2.8973
+    }
+  }
+}
